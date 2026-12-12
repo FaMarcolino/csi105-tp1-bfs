@@ -1,4 +1,5 @@
-Integrantes do grupo: Luan Henrique Pais - 24.2.8118
-		      Fabian Giovanna Marcolino dos Santos - 24.2.8130
+Integrantes do grupo:
+Luan Henrique Pais - 24.2.8118
+Fabian Giovanna Marcolino dos Santos - 24.2.8130
 
 Link do repositório: https://github.com/FaMarcolino/csi105-tp1-bfs
