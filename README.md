@@ -28,7 +28,7 @@ A interface gráfica usa `tkinter`, que já vem com o Python no Windows/macOS
 executados dentro da pasta `tp1` (a que contém o `main.py`):
 
 ```
-cd caminho\ate\a\pasta\tp1
+cd caminho\ate\a\pasta\csi105-tp1-bfs
 ```
 
 Se aparecer o erro `can't open file '...main.py'`, é porque o terminal não está nessa pasta.
