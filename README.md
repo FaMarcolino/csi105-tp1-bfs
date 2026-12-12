@@ -25,7 +25,7 @@ A interface gráfica usa `tkinter`, que já vem com o Python no Windows/macOS
 (no Linux: `sudo apt install python3-tk`).
 
 **Passo 2 – Entrar na pasta do trabalho.** Todos os comandos seguintes devem ser
-executados dentro da pasta `tp1` (a que contém o `main.py`):
+executados dentro da pasta `csi105-tp1-bfs` (a que contém o `main.py`):
 
 ```
 cd caminho\ate\a\pasta\csi105-tp1-bfs
@@ -91,7 +91,7 @@ A pasta `exemplos/` tem três imagens de teste: `toy.bmp` (exemplo do enunciado,
 `toy_sem_caminho.bmp` (equipamento cercado por obstáculos) e `planta.bmp` (planta
 2500×600 com origem e destino marcados).
 
-Rodando a partir da pasta `tp1`, estes são os resultados esperados:
+Rodando a partir da pasta `csi105-tp1-bfs`, estes são os resultados esperados:
 
 | Comando | Resultado esperado |
 |---|---|
